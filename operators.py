@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 '''
 #Arithmentic Operators
 a=30
@@ -34,6 +35,12 @@ print(num)
 
 num=10
 num/=2
+print(num)
+
+num=print(num)
+
+num=10
+num**=2
 print(num)
 
 num=10
